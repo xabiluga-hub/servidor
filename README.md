@@ -1,0 +1,2 @@
+# servidor
+Minezim dos crias
